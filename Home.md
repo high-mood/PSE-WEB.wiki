@@ -2,8 +2,7 @@
 
 ## Public routes
 
-#### GET /
-#### GET /index
+#### GET / or /index
 Return homepage/login page
 
 ## Backend routes
