@@ -85,3 +85,16 @@ Lastly study songs are classified as figure 4:
 
 By giving back recommendations based on the classified parameters, songs within a certain event can be recommended by Spotify. 
 
+### Usage
+The function can be called with the API RecommendationMetric.
+
+## Selected song recommendation
+This type of recommendation is based on one given song. The user can choose a song from their history. The target mood is the current mood of a user.
+
+### Flow
+The given song is given to the Spotify recommendation API to recommend fifty songs. These fifty songs go through the mood analyser to obtain the excitedness and happiness of the songs. Thereafter the songs get ordered based on their Euclidean distance from the target mood, the target mood is the current user mood.
+
+### Usage
+The function can be called with the API
+
+
